@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creighton App</title>
+    <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <h1>Creighton</h1>
+            </div>
+            <div class="user-icon">
+                <span>👤</span>
+            </div>
+        </header>
+
+        <nav class="tab-nav">
+            <button class="tab-btn active" data-tab="home">Home</button>
+            <button class="tab-btn" data-tab="news">News</button>
+            <button class="tab-btn" data-tab="events">Events</button>
+            <button class="tab-btn" data-tab="directory">Directory</button>
+            <button class="tab-btn" data-tab="map">Map</button>
+        </nav>
+
+        <main>
+            <div id="home" class="tab-content active">
+                <div class="welcome-card">
+                    <h2>Welcome to Creighton!</h2>
+                    <p>Your gateway to university life.</p>
+                </div>
+                <div class="quick-links">
+                    <div class="link-card">
+                        <h3>📅 Schedule</h3>
+                        <p>View your class schedule</p>
+                    </div>
+                    <div class="link-card">
+                        <h3>📚 Library</h3>
+                        <p>Access library resources</p>
+                    </div>
+                    <div class="link-card">
+                        <h3>🍽️ Dining</h3>
+                        <p>Check dining hall menus</p>
+                    </div>
+                    <div class="link-card">
+                        <h3>🏃 Fitness</h3>
+                        <p>Gym hours and facilities</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="news" class="tab-content">
+                <h2>Latest News</h2>
+                <div class="news-item">
+                    <h3>Spring Semester Begins</h3>
+                    <p>Classes start on January 22. Don't forget to check your schedule!</p>
+                    <span class="date">Jan 20, 2024</span>
+                </div>
+                <div class="news-item">
+                    <h3>New Research Center Opens</h3>
+                    <p>The Creighton Institute for Data Science is now open for student projects.</p>
+                    <span class="date">Jan 15, 2024</span>
+                </div>
+            </div>
+
+            <div id="events" class="tab-content">
+                <h2>Upcoming Events</h2>
+                <div class="event-item">
+                    <h3>CS Club Hackathon</h3>
+                    <p>Join us for 24 hours of coding!</p>
+                    <span class="date">March 15-16, 2024</span>
+                </div>
+                <div class="event-item">
+                    <h3>Career Fair</h3>
+                    <p>Meet potential employers from top tech companies.</p>
+                    <span class="date">February 10, 2024</span>
+                </div>
+            </div>
+
+            <div id="directory" class="tab-content">
+                <h2>Directory</h2>
+                <div class="search-bar">
+                    <input type="text" placeholder="Search for people or departments...">
+                </div>
+                <div class="directory-item">
+                    <h3>Dr. John Smith</h3>
+                    <p>Computer Science Professor</p>
+                    <p>Email: john.smith@creighton.edu</p>
+                </div>
+                <div class="directory-item">
+                    <h3>IT Help Desk</h3>
+                    <p>Technical Support</p>
+                    <p>Phone: (402) 280-HELP</p>
+                </div>
+            </div>
+
+            <div id="map" class="tab-content">
+                <h2>Campus Map</h2>
+                <div class="map-placeholder">
+                    <p>Interactive campus map would be here.</p>
+                    <p>Features: Building locations, parking, emergency exits.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
